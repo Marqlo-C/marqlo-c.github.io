@@ -485,3 +485,13 @@ img.tab-fav { background: none; }
 .prose .proof-list .rail-label { padding-left: 0; padding-right: 0; }
 .prose .proof-list .proof-body { margin: 8px 0 14px; }
 .prose .proof-list .rail-label { color: var(--accent); }
+/* Option A: quiet list */
+.prose .proof-list .proof { border-top: 1px solid var(--line-faint); }
+.prose .proof-list .rail-label + .proof { border-top: 0; }
+.prose .proof-list .proof summary { margin: 0; padding: 12px 0; border-radius: 0; background: none !important; }
+.prose .proof-list .proof-title { font-size: 15.5px; }
+.prose .proof-list .proof-arrow { width: 14px; }
+.prose .proof-list .proof-body { margin: 0 0 16px 24px; padding: 2px 0 2px 16px; background: none; border: 0; border-left: 2px solid var(--accent-a2); border-radius: 0; color: var(--ink-2); }
+.prose .proof-list .rail-label { padding-top: 22px; padding-bottom: 4px; }
+.prose .proof-list .rail-label:first-child { padding-top: 0; }
+.ok-txt { color: var(--ok); }
