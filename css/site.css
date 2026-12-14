@@ -179,11 +179,11 @@ h3 { font: 400 clamp(22px, 2vw, 26px)/1.2 var(--serif); letter-spacing: -.01em; 
 .window:hover .lights i:nth-child(2) { background: #febc2e; color: #93620f; }
 .window:hover .lights i:nth-child(3) { background: #28c840; color: #0e6d16; }
 /* Icons drawn as bars so they stay centered in any font */
-.window:hover .lights i::before, .window:hover .lights i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 6px; height: 1.2px; border-radius: 1px; background: currentColor; transform: translate(-50%, -50%); }
+.window:hover .lights i::before, .window:hover .lights i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 5px; height: 1px; border-radius: 1px; background: currentColor; transform: translate(-50%, -50%); }
 .window:hover .lights i:nth-child(1)::before { transform: translate(-50%, -50%) rotate(45deg); }
 .window:hover .lights i:nth-child(1)::after { transform: translate(-50%, -50%) rotate(-45deg); }
 .window:hover .lights i:nth-child(2)::before { display: none; }
-.window:hover .lights i:nth-child(3)::before { width: 1.2px; height: 6px; }
+.window:hover .lights i:nth-child(3)::before { width: 1px; height: 5px; }
 .window-badge { z-index: 1; }
 
 /* ---- Motion ---- */
@@ -236,8 +236,8 @@ h3 { font: 400 clamp(22px, 2vw, 26px)/1.2 var(--serif); letter-spacing: -.01em; 
   .window-badge { display: none; }
   .lights { left: 10px; gap: 6px; }
   .lights i { width: 10px; height: 10px; }
-  .window:hover .lights i::before, .window:hover .lights i::after { width: 5px; }
-  .window:hover .lights i:nth-child(3)::before { width: 1.2px; height: 5px; }
+  .window:hover .lights i::before, .window:hover .lights i::after { width: 4px; }
+  .window:hover .lights i:nth-child(3)::before { width: 1px; height: 4px; }
   .app-main { padding: 18px; }
   .profile { gap: 14px; }
   .profile img { width: 64px; height: 80px; }
@@ -453,7 +453,7 @@ img.tab-fav { background: none; }
 .pm-good .pm-histnote { color: #b7cdf0; }
 
 /* About: scannable layout */
-.about-lede { font-size: 18px; line-height: 1.6; color: var(--ink); }
+.about-lede { color: var(--ink); }
 .proof-list { margin: 8px -10px 20px; }
 .proof-list .rail-label { padding-top: 18px; }
 .proof summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 10px; padding: 9px 10px; border-radius: 6px; color: var(--ink); transition: background .2s ease; }
