@@ -172,15 +172,18 @@ h3 { font: 400 clamp(22px, 2vw, 26px)/1.2 var(--serif); letter-spacing: -.01em; 
 
 /* ---- macOS window controls (decorative) ---- */
 .lights { position: absolute; left: 14px; top: 0; bottom: 0; display: flex; align-items: center; gap: 8px; }
-.lights i { width: 12px; height: 12px; border-radius: 50%; display: grid; place-items: center;
+.lights i { position: relative; width: 12px; height: 12px; border-radius: 50%;
   background: var(--card-3); border: .5px solid color-mix(in srgb, var(--ink) 14%, transparent);
-  font: 700 8px/1 var(--sans); font-style: normal; color: transparent; transition: background .15s ease, color .15s ease; }
-.window:hover .lights i:nth-child(1) { background: #ff5f57; color: rgba(80,0,0,.65); }
-.window:hover .lights i:nth-child(2) { background: #febc2e; color: rgba(90,50,0,.65); }
-.window:hover .lights i:nth-child(3) { background: #28c840; color: rgba(0,60,0,.65); }
-.window:hover .lights i:nth-child(1)::after { content: "×"; }
-.window:hover .lights i:nth-child(2)::after { content: "−"; }
-.window:hover .lights i:nth-child(3)::after { content: "+"; }
+  font-style: normal; color: transparent; transition: background .15s ease, color .15s ease; }
+.window:hover .lights i:nth-child(1) { background: #ff5f57; color: #8d211e; }
+.window:hover .lights i:nth-child(2) { background: #febc2e; color: #93620f; }
+.window:hover .lights i:nth-child(3) { background: #28c840; color: #0e6d16; }
+/* Icons drawn as bars so they stay centered in any font */
+.window:hover .lights i::before, .window:hover .lights i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 6px; height: 1.2px; border-radius: 1px; background: currentColor; transform: translate(-50%, -50%); }
+.window:hover .lights i:nth-child(1)::before { transform: translate(-50%, -50%) rotate(45deg); }
+.window:hover .lights i:nth-child(1)::after { transform: translate(-50%, -50%) rotate(-45deg); }
+.window:hover .lights i:nth-child(2)::before { display: none; }
+.window:hover .lights i:nth-child(3)::before { width: 1.2px; height: 6px; }
 .window-badge { z-index: 1; }
 
 /* ---- Motion ---- */
@@ -233,6 +236,8 @@ h3 { font: 400 clamp(22px, 2vw, 26px)/1.2 var(--serif); letter-spacing: -.01em; 
   .window-badge { display: none; }
   .lights { left: 10px; gap: 6px; }
   .lights i { width: 10px; height: 10px; }
+  .window:hover .lights i::before, .window:hover .lights i::after { width: 5px; }
+  .window:hover .lights i:nth-child(3)::before { width: 1.2px; height: 5px; }
   .app-main { padding: 18px; }
   .profile { gap: 14px; }
   .profile img { width: 64px; height: 80px; }
@@ -446,3 +451,25 @@ img.tab-fav { background: none; }
 .pm-histnote { font: 400 10.5px/1.2 var(--mono); color: var(--ink-4); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pm-bad .pm-histnote { color: #c98a7d; }
 .pm-good .pm-histnote { color: #b7cdf0; }
+
+/* About: scannable layout */
+.about-lede { font-size: 18px; line-height: 1.6; color: var(--ink); }
+.proof-list { margin: 8px -10px 20px; }
+.proof-list .rail-label { padding-top: 18px; }
+.proof summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 10px; padding: 9px 10px; border-radius: 6px; color: var(--ink); transition: background .2s ease; }
+.proof summary::-webkit-details-marker { display: none; }
+.proof summary:hover { background: var(--line-faint); }
+.proof[open] summary { background: color-mix(in srgb, var(--ink) 7.5%, transparent); }
+.proof-arrow { font: 400 12.5px/1 var(--mono); color: var(--accent); transition: transform .2s ease; }
+.proof[open] .proof-arrow { transform: rotate(90deg); }
+.proof-title { flex: 1; font-size: 16px; }
+.proof-meta { color: var(--ink-4); font-size: 11.5px; white-space: nowrap; }
+.proof-body { margin: 8px 10px 14px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line-faint); border-radius: 8px; font-size: 15px; }
+.proof-body p { margin: 0 0 12px; }
+.proof-body p:last-child { margin: 0; }
+@media (max-width: 640px) {
+  .proof summary { flex-wrap: wrap; row-gap: 4px; }
+  .proof-meta { flex-basis: 100%; padding-left: 22px; }
+  .proof-body { padding: 14px 16px; }
+  .proof-list .rail-label { display: block; }
+}
