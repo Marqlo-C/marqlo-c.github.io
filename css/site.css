@@ -462,7 +462,7 @@ img.tab-fav { background: none; }
 .proof[open] summary { background: color-mix(in srgb, var(--ink) 7.5%, transparent); }
 .proof-arrow { font: 400 12.5px/1 var(--mono); color: var(--accent); transition: transform .2s ease; }
 .proof[open] .proof-arrow { transform: rotate(90deg); }
-.proof-title { flex: 1; font-size: 16px; }
+.proof-title { flex: 1; font-size: 16px; font-weight: 500; }
 .proof-meta { color: var(--ink-4); font-size: 11.5px; white-space: nowrap; }
 .proof-body { margin: 8px 10px 14px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line-faint); border-radius: 8px; font-size: 15px; }
 .proof-body p { margin: 0 0 12px; }
@@ -473,3 +473,15 @@ img.tab-fav { background: none; }
   .proof-body { padding: 14px 16px; }
   .proof-list .rail-label { display: block; }
 }
+.proof-title { color: var(--ink-3); transition: color .2s ease; }
+.proof summary:hover .proof-title, .proof[open] .proof-title { color: var(--ink); }
+.about-close { border-top: 0; padding-top: 0; }
+.prose .proof-list { margin: 28px -10px 0; }
+.prose .proof-list .rail-label:first-child { padding-top: 0; }
+.prose .proof-list { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line-faint); }
+.prose .proof-list::before { content: none; }
+.prose .proof-list { margin-left: 0; margin-right: 0; }
+.prose .proof-list .proof summary { margin: 0 -10px; }
+.prose .proof-list .rail-label { padding-left: 0; padding-right: 0; }
+.prose .proof-list .proof-body { margin: 8px 0 14px; }
+.prose .proof-list .rail-label { color: var(--accent); }
