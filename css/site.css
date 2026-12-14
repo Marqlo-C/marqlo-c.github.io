@@ -495,3 +495,11 @@ img.tab-fav { background: none; }
 .prose .proof-list .rail-label { padding-top: 22px; padding-bottom: 4px; }
 .prose .proof-list .rail-label:first-child { padding-top: 0; }
 .ok-txt { color: var(--ok); }
+.prose .proof-list .proof summary { padding: 8px 0; }
+.prose .proof-list .rail-label { padding-top: 16px; padding-bottom: 2px; }
+.prose .proof-list .rail-label:first-child { padding-top: 0; }
+.prose .proof-list { padding-top: 20px; }
+.prose .proof-list .proof-arrow { font: 400 9px/1 var(--sans); color: var(--ink-3); display: inline-block; transform-origin: 50% 50%; position: relative; top: -2px; }
+.prose .proof-list .proof[open] .proof-arrow { transform: rotate(90deg); }
+.prose .proof-list .proof-title { font-size: 14.5px; }
+.prose .proof-list .proof-body { font-size: 14px; line-height: 1.65; }
