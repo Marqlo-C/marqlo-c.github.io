@@ -22,6 +22,10 @@ Open http://localhost:8000. Any static file server works; there is nothing to in
 | Experience | A timeline |
 | Contact | GitHub, LinkedIn and the résumé |
 
+## Why it looks like this
+
+The birds in the hero are a murmuration: about 2,600 birds that flock on their own, then periodically gather into my "ml" monogram and scatter again. Projects sit in app windows because that's how you actually meet software. Each card shows real footage, but only on hover, so the page stays calm until you ask for more.
+
 ## How it's put together
 
 | Path | What it holds |
