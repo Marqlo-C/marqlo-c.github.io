@@ -38,7 +38,7 @@ p { margin: 0 0 1em; }
 .eyebrow.accent { color: var(--accent); }
 
 /* Nav */
-.nav-wrap { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line-faint); }
+.nav-wrap { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 82%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line-faint); }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 60px; }
 .wordmark { font-weight: 600; color: var(--ink); letter-spacing: -.01em; }
 .nav-links { display: flex; gap: 28px; font-size: 14px; }
@@ -57,7 +57,7 @@ p { margin: 0 0 1em; }
 
 /* Hero */
 .hero { text-align: center; padding-top: 88px; padding-bottom: 40px; }
-.strip { display: inline-flex; align-items: center; gap: 12px; padding: 8px 16px 8px 8px; margin-bottom: 30px; border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--card) 70%, transparent); backdrop-filter: blur(8px); color: var(--ink-2); font-size: 15px; transition: border-color .2s ease; }
+.strip { display: inline-flex; align-items: center; gap: 12px; padding: 8px 16px 8px 8px; margin-bottom: 30px; border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--card) 70%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); color: var(--ink-2); font-size: 15px; transition: border-color .2s ease; }
 .strip:hover { border-color: var(--line-strong); }
 .strip-tag { background: var(--ink); color: var(--bg); border-radius: 999px; padding: 4px 10px; font: 400 11px/1.2 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
 .hero h1 { font-size: clamp(44px, 6.4vw, 96px); letter-spacing: -.03em; line-height: 1.02; margin-bottom: 24px; }
@@ -249,7 +249,7 @@ h3 { font: 400 clamp(22px, 2vw, 26px)/1.2 var(--serif); letter-spacing: -.01em; 
   .nav-link-quiet { display: none; }
   .btn { white-space: normal; }
   .bottom-nav { display: flex; justify-content: space-around; position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 20;
-    background: color-mix(in srgb, var(--card) 85%, transparent); backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 999px; padding: 4px;
+    background: color-mix(in srgb, var(--card) 85%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 999px; padding: 4px;
     box-shadow: 0 12px 30px -12px rgba(27,25,22,.35); }
   .bottom-nav a { flex: 1; text-align: center; padding: 10px 0; border-radius: 999px; font: 400 10.5px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
   .bottom-nav a:active { background: var(--line-faint); }

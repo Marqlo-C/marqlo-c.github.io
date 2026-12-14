@@ -228,7 +228,13 @@
       // so the reader doesn't land several sections further down.
       const before = toggle.getBoundingClientRect().top;
       showAll = !showAll; renderProjects();
-      if (!showAll) scrollBy({ top: toggle.getBoundingClientRect().top - before, behavior: "instant" });
+      if (!showAll) {
+        // Jump without animating. Older Safari rejects behavior: "instant", so switch off smooth scrolling briefly instead.
+        const root = document.documentElement, prev = root.style.scrollBehavior;
+        root.style.scrollBehavior = "auto";
+        scrollBy(0, toggle.getBoundingClientRect().top - before);
+        root.style.scrollBehavior = prev;
+      }
     });
   }
 
