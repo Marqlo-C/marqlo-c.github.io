@@ -41,7 +41,7 @@
       ],
       tags: ["Next.js", "Node.js", "Socket.io", "MongoDB Atlas", "OpenRouter", "Mapbox GL", "JWT", "PWA"],
       liveLink: "https://safehavenone.onrender.com",
-      link: "https://github.com/Marqlo-C/SafeHaven",
+      link: "https://github.com/Marqlo-C/safehaven-crisis-support-app",
       windowTitle: "SafeHaven · iOS preview",
       shots: [
         { label: "Overview", photo: img("safehaven-hero.webp"), caption: "SafeHaven's private home, unlocked behind a disguise app", headline: ["Looks like any other app.", "Works like a lifeline."], icons: [img("safehaven-icon-calculator.png"), img("safehaven-icon-news.png"), img("safehaven-icon-weather.png")], tagline: "You’re one tap away from support." },
@@ -86,7 +86,7 @@
       summary: "HackDavis build, since expanded: wildfire warnings for any US address. Plans a road-routed escape that avoids the fire, the wind-driven ember plume and Caltrans closures, sends push alerts for saved places with the app closed, and works offline. Pulls 15+ live sources including NIFC, NASA VIIRS, NWS, FEMA and Medicare hospital data.",
       tags: ["React", "TypeScript", "Leaflet", "Vercel Functions", "Web Push", "PWA", "OSRM", "NASA FIRMS"],
       media: { kind: "video", src: img("embergency-clip.mp4"), poster: img("embergency-poster.webp"), alt: "Embergency map: animated escape route up the Big Sur coast" },
-      link: "https://github.com/Marqlo-C/embergency-wildfire-response",
+      link: "https://github.com/Marqlo-C/embergency-wildfire-response-app",
       liveLink: "https://embergency.marqlott.dev/"
     },
     {
@@ -112,7 +112,7 @@
       chip: "Best game 3,800 · plain DQN 1,320",
       spark: "0.0,22.8 2.4,22.7 4.9,22.8 7.3,22.6 9.8,22.6 12.2,22.4 14.7,22.3 17.1,21.9 19.6,22.0 22.0,22.1 24.5,21.5 26.9,20.7 29.4,20.6 31.8,21.1 34.3,21.2 36.7,21.3 39.2,21.0 41.6,20.5 44.1,20.2 46.5,19.4 49.0,18.0 51.4,16.9 53.9,16.8 56.3,16.4 58.8,15.7 61.2,15.8 63.7,14.7 66.1,15.0 68.6,15.3 71.0,14.7 73.5,14.0 75.9,11.8 78.4,12.1 80.8,11.9 83.3,10.8 85.7,11.4 88.2,9.9 90.6,10.3 93.1,11.1 95.5,10.8 98.0,5.3 100.4,2.7 102.9,4.5 105.3,11.9 107.8,6.0 110.2,10.7 112.7,10.9 115.1,12.0 117.6,10.2 120.0,9.7",
       media: { kind: "video", src: img("mspacman-clip.mp4"), poster: img("mspacman-poster.webp"), pixel: true, alt: "The trained agent playing Ms. Pac-Man, maze shown in two halves" },
-      link: "https://github.com/Marqlo-C/Ms_Pac-Man--Agent"
+      link: "https://github.com/Marqlo-C/ms-pacman-agent"
     },
     {
       title: "Connect 4 Agent — Adversarial Search Engine",
