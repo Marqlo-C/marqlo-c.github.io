@@ -157,7 +157,7 @@
       summary: "ECS 132 final project: a covert timing channel that hides a secret message in the gaps between network packets, then shapes those gaps toward real Skype traffic and tests how detectable the hidden stream is with Q-Q and CDF comparisons. Simulated buffer overflow and underflow odds under uniform and exponential delay models.",
       tags: ["Python", "Jupyter Notebook", "Probability", "Covert Channels", "NumPy", "Pandas", "Matplotlib"],
       media: { kind: "covert" },
-      link: "https://github.com/Marqlo-C/Secret_Message_Encoder"
+      link: "https://github.com/Marqlo-C/secret-message-encoder"
     }
   ];
 
