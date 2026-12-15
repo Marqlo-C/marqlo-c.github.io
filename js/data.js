@@ -131,6 +131,15 @@
       link: ""
     },
     {
+      title: "Evolving Cooperation — Agent-Based Prisoner's Dilemma",
+      summary: "PSC 120 lab turned live sim: 2,000 agents play the prisoner's dilemma with their neighbors, reproduce on what they earn, and die broke or old. I wrote the Tit-for-Tat and Pavlov strategies on per-opponent memory in Java/MASON, then ported the model to the browser.",
+      tags: ["Java", "MASON", "JavaScript", "Agent-Based Modeling", "Game Theory", "Canvas"],
+      chip: "2,000 agents · 8 strategies",
+      media: { kind: "video", src: img("cooperation-clip.mp4"), poster: img("cooperation-poster.webp"), alt: "Tit-for-Tat agents (purple) crowding out defectors (red) on the simulation grid" },
+      demo: "https://cooperation.marqlott.dev",
+      link: "https://github.com/Marqlo-C/evolving-cooperation-model"
+    },
+    {
       title: "Grocer's Gauntlet — Procedural Roguelite Shopping Crawler",
       summary: "Run-based shopping crawler built in Godot 4. Each trip deeper into the store raises risk and opportunity, with cart selection, procedural aisles, a haggling minigame and custom shaders. I built the Basket of Holding inventory menu.",
       tags: ["Godot", "GDScript", "Shaders", "Procedural Generation", "Dialogue System", "Pixel Art"],
