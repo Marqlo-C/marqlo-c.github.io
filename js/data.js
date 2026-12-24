@@ -40,7 +40,7 @@
         "Socket.io crisis gateway tested at 100+ simulated concurrent encrypted sessions with sub-100ms round trips.",
       ],
       tags: ["Next.js", "Node.js", "Socket.io", "MongoDB Atlas", "OpenRouter", "Mapbox GL", "JWT", "PWA"],
-      liveLink: "https://safehavenone.onrender.com",
+      liveLink: "https://safehaven.marqlott.dev",
       link: "https://github.com/Marqlo-C/safehaven-crisis-support-app",
       windowTitle: "SafeHaven · iOS preview",
       shots: [
